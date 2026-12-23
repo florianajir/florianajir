@@ -1,16 +1,28 @@
-## 🫡 Who am I
+### Hi, I'm [Florian Ajir](https://about.me/florianajir/) 👋
 
-My name is [Florian Ajir](https://about.me/florianajir/), I'm a french digital native, senior web developer and humble former startup CTO. 
+Senior Web Developer, Software Architect & former startup CTO based in France.  
+Designing scalable architectures, building web apps, and tinkering with infrastructure.
 
-If you want to hire me, or discuss about a collaboration, feel free to reach me on [my linkedin profile](https://www.linkedin.com/in/florianajir) or contact me via [this form](https://florianajir.github.io).
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/florianajir)
+[![Contact](https://img.shields.io/badge/Contact-181717?style=flat-square&logo=maildotru&logoColor=white)](https://florianajir.github.io)
+[![StackShare](https://img.shields.io/badge/Full_Stack-0690FA?style=flat-square&logo=stackshare&logoColor=white)](https://stackshare.io/florianajir/my-stack#stack)
 
-I'm coding with PHP, Symfony, Javascript, Typescript, Next.js, Bash, Python, Java and some other languages. But my crafts also imply the use of tools like linux, git, docker, elasticsearch, and many others, if you want to see a more complete list follow [my stackshare profile](https://stackshare.io/florianajir/my-stack#stack).
+---
 
-## 🛠️ What I do
+#### 🛠️ Core Stack
 
-Actually coding an mvp ethical online business (TBA), playing with raspberry pi, domotic, infosec/pentest, web3 and AI stuffs. 
+| Area | Technologies |
+| :--- | :--- |
+| **Backend** | PHP, Symfony, Node.js, Python, Java |
+| **Frontend** | TypeScript, JavaScript, React, Next.js |
+| **Architecture & Ops** | System Design, Linux, Docker, Git, Bash |
 
-## 📊 Github stats
+#### ⚡ Beyond Work
+
+`Raspberry Pi` · `Self-Hosting` · `Home Automation` · `InfoSec` · `Web3` · `AI`
+
+
+#### 📊 Github stats
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=florianajir&show_icons=true&theme=tokyonight)](https://github.com/florianajir)
 [![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=florianajir&theme=tokyonight)](https://github.com/florianajir/)
